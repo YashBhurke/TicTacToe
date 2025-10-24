@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe Game</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="background"></div>
+    <div id="game-container" class="animate__animated animate__fadeIn">
+        <div id="start-screen">
+            <h1 class="animate__animated animate__bounce">Tic Tac Toe</h1>
+            <button id="single-player-btn" class="btn animate__animated animate__pulse"><i class="fas fa-robot"></i> Single Player</button>
+            <button id="two-player-btn" class="btn animate__animated animate__pulse"><i class="fas fa-users"></i> Two Players</button>
+        </div>
+        <div id="difficulty-screen" class="hidden">
+            <h2>Choose Difficulty</h2>
+            <button id="easy-btn" class="btn">Easy</button>
+            <button id="medium-btn" class="btn">Medium</button>
+            <button id="hard-btn" class="btn">Hard</button>
+        </div>
+        <div id="game-board" class="hidden">
+            <div id="status">Player X's turn</div>
+            <div class="board">
+                <div class="cell" data-index="0"></div>
+                <div class="cell" data-index="1"></div>
+                <div class="cell" data-index="2"></div>
+                <div class="cell" data-index="3"></div>
+                <div class="cell" data-index="4"></div>
+                <div class="cell" data-index="5"></div>
+                <div class="cell" data-index="6"></div>
+                <div class="cell" data-index="7"></div>
+                <div class="cell" data-index="8"></div>
+            </div>
+            <button id="reset-btn" class="btn">Reset Game</button>
+        </div>
+    </div>
+    <script src="./script.js"></script>
+</body>
+</html>
